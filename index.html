@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#24484b">
+<title>Gestar com Cuidado | Informação e acolhimento</title>
+<style>
+:root{--deep:#24484b;--teal:#5c8981;--sage:#e8f0eb;--cream:#fbf8f2;--rose:#d98c7d;--ink:#26383a;--muted:#627477;--white:#fff;--line:#dce6e0;--gold:#e9c98c}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:#28665f}a:focus,button:focus{outline:3px solid var(--gold);outline-offset:3px}
+header{background:var(--deep);color:white;padding:18px max(22px,calc((100% - 1120px)/2));display:flex;align-items:center;justify-content:space-between;gap:20px;position:sticky;top:0;z-index:5}
+.brand{font-family:Georgia,serif;font-size:22px;letter-spacing:.3px}.brand small{display:block;font:11px system-ui;letter-spacing:2px;text-transform:uppercase;color:#c8ddd5}
+nav{display:flex;gap:18px;flex-wrap:wrap}nav a{color:#f4f7f3;text-decoration:none;font-size:13px}
+.hero{background:linear-gradient(120deg,#e8f0eb 0%,#f8eee7 100%);padding:74px 22px 66px}
+.wrap{max-width:1120px;margin:auto}.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:38px}
+.eyebrow{color:#547c74;text-transform:uppercase;letter-spacing:2px;font-size:12px;font-weight:750}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.15;color:var(--deep);font-weight:500}
+h1{font-size:clamp(40px,6vw,66px);margin:15px 0 20px}h2{font-size:clamp(30px,4vw,42px);margin:0 0 14px}h3{font-size:24px;margin:0 0 10px}
+.hero p{font-size:18px;max-width:620px;color:#42585a}
+.hero-art{min-height:310px;border-radius:48% 48% 20px 20px;background:#dce9e1;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.hero-art:before{content:"";width:205px;height:205px;border:2px solid #71978d;border-radius:50%;position:absolute}
+.mother{font-size:112px;z-index:1;filter:saturate(.7)}
+.hero-note{position:absolute;bottom:20px;right:18px;background:white;padding:12px 17px;border-radius:14px;color:var(--deep);font:italic 15px Georgia;box-shadow:0 8px 30px #24484b18}
+.btn{display:inline-block;background:var(--deep);color:white;padding:13px 20px;border-radius:30px;text-decoration:none;font-size:14px;font-weight:700;margin-top:10px}
+section{padding:68px 22px}.intro{text-align:center;max-width:780px;margin:0 auto 34px}.intro p{color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:white;border:1px solid var(--line);border-radius:20px;padding:25px;box-shadow:0 8px 28px #24484b08}
+.card .emoji{font-size:30px;margin-bottom:12px}.card p{color:var(--muted);font-size:14px}
+.soft{background:var(--sage)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:start}
+.step{display:flex;gap:15px;margin:20px 0}.num{flex:0 0 34px;height:34px;border-radius:50%;background:var(--deep);color:white;display:grid;place-items:center;font-weight:700}
+.callout{background:#fff3ed;border-left:4px solid var(--rose);padding:18px 20px;border-radius:0 14px 14px 0;margin:20px 0}
+.info{background:white;border:1px solid var(--line);border-radius:18px;padding:22px;margin:18px 0}
+.info ul{padding-left:20px}.info li{margin:8px 0}
+.tag{display:inline-block;background:#e8f0eb;color:#3e6e65;border-radius:20px;padding:5px 11px;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:1px;margin-bottom:10px}
+details{background:white;border:1px solid var(--line);border-radius:14px;padding:16px 19px;margin:11px 0}
+summary{cursor:pointer;font-weight:700;color:var(--deep)}details p{color:var(--muted);margin-bottom:2px}
+.quote{background:var(--deep);color:white;text-align:center;padding:48px 22px}.quote h2{color:white}.quote p{font:italic 23px Georgia;max-width:750px;margin:14px auto}
+footer{background:#1c383b;color:#e7efeb;padding:35px 22px;font-size:13px}footer a{color:#d7e9df}
+.sources{font-size:12px;color:#d0ded9;line-height:1.8}.disclaimer{font-size:12px;color:#647477}
+@media(max-width:760px){header{position:static;display:block}nav{margin-top:13px;gap:12px}nav a{font-size:12px}.hero{padding:48px 20px}.hero-grid,.split{grid-template-columns:1fr}.hero-art{min-height:230px}.mother{font-size:85px}.cards{grid-template-columns:1fr}section{padding:48px 20px}}
+@media print{header{position:static}.btn{display:none}body{background:white}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">Gestar com Cuidado<small>Informação • prevenção • acolhimento</small></div>
+  <nav aria-label="Navegação principal">
+    <a href="#entenda">Entenda</a><a href="#prevencao">Pré-natal</a><a href="#sifilis">Sífilis</a><a href="#hiv">HIV</a><a href="#htlv">HTLV</a><a href="#apoio">Seus direitos</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero">
+ <div class="wrap hero-grid">
+  <div>
+   <div class="eyebrow">Um espaço seguro para você</div>
+   <h1>Você merece cuidado. Sem vergonha. Sem julgamentos.</h1>
+   <p>Receber um resultado positivo durante a gestação pode trazer medo, dúvidas e insegurança. Mas você não está sozinha. Há acompanhamento e medidas de cuidado para proteger sua saúde e a do bebê.</p>
+   <a class="btn" href="#entenda">Comece por aqui ↓</a>
+  </div>
+  <div class="hero-art" role="img" aria-label="Ilustração simbólica de acolhimento à gestante">
+   <div class="mother">🤰🏽</div><div class="hero-note">Informação também é cuidado.</div>
+  </div>
+ </div>
+</section>
+
+<section id="entenda">
+ <div class="wrap">
+  <div class="intro"><div class="eyebrow">Primeiro, vamos conversar</div><h2>O que é transmissão vertical?</h2>
+   <p>É quando uma infecção passa da gestante para o bebê durante a gravidez, no parto ou, em algumas infecções, pela amamentação. O pré-natal permite identificar essas situações e iniciar os cuidados no momento adequado.</p></div>
+  <div class="cards">
+   <article class="card"><div class="emoji">🧪</div><h3>Testar é cuidar</h3><p>Os exames fazem parte do pré-natal mesmo quando você não apresenta sintomas. Um resultado precisa ser interpretado pela equipe de saúde.</p></article>
+   <article class="card"><div class="emoji">🤝</div><h3>Você não está sozinha</h3><p>O atendimento deve ser respeitoso, sigiloso e sem discriminação. Você pode pedir que expliquem tudo novamente, quantas vezes precisar.</p></article>
+   <article class="card"><div class="emoji">🌱</div><h3>Há caminhos de cuidado</h3><p>Diagnóstico oportuno, tratamento ou acompanhamento adequado e cuidado do bebê ajudam a prevenir ou reduzir riscos.</p></article>
+  </div>
+ </div>
+</section>
+
+<section class="soft" id="prevencao">
+ <div class="wrap split">
+  <div><div class="eyebrow">Durante a gestação</div><h2>O pré-natal é seu aliado</h2>
+   <p>Compareça às consultas, leve seus exames e conte à equipe se tiver dúvidas, sintomas, uma possível exposição ou dificuldade para seguir alguma orientação. Não espere sentir alguma coisa para fazer os testes.</p>
+   <div class="callout"><strong>Importante:</strong> um teste negativo não elimina a necessidade de repetir exames nos momentos recomendados. Use preservativo nas relações sexuais durante a gestação e a amamentação para reduzir o risco de novas infecções.</div>
+  </div>
+  <div class="info">
+   <span class="tag">Testagem recomendada pelo Ministério da Saúde</span>
+   <h3>Em quais momentos?</h3>
+   <ul>
+    <li><strong>Início do pré-natal / primeiro trimestre:</strong> testes para HIV, sífilis e hepatites virais B e C.</li>
+    <li><strong>Último trimestre:</strong> repetir os testes de HIV e sífilis.</li>
+    <li><strong>No parto:</strong> testes para HIV e sífilis, mesmo que já tenham sido realizados antes. O teste para hepatite B também é indicado se a gestante não foi vacinada.</li>
+    <li><strong>Se houver exposição de risco ou violência sexual:</strong> procure atendimento para avaliação e testagem sem demora.</li>
+   </ul>
+   <p class="disclaimer">A equipe pode solicitar outros exames ou repetir a testagem conforme sua situação clínica.</p>
+  </div>
+ </div>
+</section>
+
+<section id="sifilis">
+ <div class="wrap split">
+  <div><span class="tag">01 • Sífilis</span><h2>Sífilis na gestação: tem tratamento</h2>
+   <p>A sífilis é uma infecção causada por bactéria. Na gestação, pode passar pela placenta para o bebê e também pode ocorrer transmissão no parto em situações de lesões ativas.</p>
+   <p>Mesmo sem sinais ou sintomas, a infecção pode estar presente. Por isso, fazer os testes durante o pré-natal é tão importante.</p>
+   <div class="callout"><strong>Não adie o cuidado.</strong> Se o teste for reagente, procure a equipe de saúde para avaliação e início do tratamento indicado. O tratamento oportuno é fundamental para prevenir a sífilis congênita.</div>
+  </div>
+  <div class="info">
+   <h3>Se o resultado for positivo, o que acontece?</h3>
+   <ul>
+    <li>A equipe avaliará o resultado, seu histórico e os exames necessários.</li>
+    <li>A penicilina benzatina é o medicamento de escolha para tratar a sífilis na gestação e é disponibilizada pelo SUS.</li>
+    <li>É importante iniciar o tratamento o quanto antes e comparecer a todas as aplicações e consultas indicadas.</li>
+    <li>A parceria sexual deve ser orientada, testada e tratada quando indicado, para evitar que você se infecte novamente.</li>
+    <li>O acompanhamento da gestante e do bebê deve continuar após o tratamento.</li>
+   </ul>
+   <p><strong>Lembre-se:</strong> ter sífilis não é motivo para culpa ou vergonha. O importante é procurar atendimento e seguir o cuidado.</p>
+  </div>
+ </div>
+</section>
+
+<section class="soft" id="hiv">
+ <div class="wrap split">
+  <div><span class="tag">02 • HIV</span><h2>HIV na gestação: acompanhamento protege</h2>
+   <p>O HIV pode ser transmitido durante a gestação, o parto e a amamentação. Com diagnóstico, tratamento e acompanhamento adequados, o risco de transmissão para o bebê pode ser muito reduzido.</p>
+   <p>É possível viver a gestação recebendo cuidado. O diagnóstico não retira seus direitos e não define seu valor como pessoa, mãe ou mulher.</p>
+   <div class="callout"><strong>Não interrompa os medicamentos por conta própria.</strong> Se sentir efeitos adversos, medo ou dificuldade para tomar a medicação, converse com a equipe. Há acompanhamento para ajudar você.</div>
+  </div>
+  <div class="info">
+   <h3>Quais cuidados podem ser necessários?</h3>
+   <ul>
+    <li>Iniciar ou manter a terapia antirretroviral (TARV) conforme prescrição durante a gestação.</li>
+    <li>Realizar exames de carga viral e contagem de linfócitos CD4 conforme orientação.</li>
+    <li>Planejar o parto com a equipe, considerando os resultados e a situação clínica.</li>
+    <li>Após o nascimento, o bebê deverá receber os medicamentos preventivos indicados e acompanhamento especializado.</li>
+    <li><strong>Amamentação:</strong> no Brasil, não é recomendada para quem vive com HIV. O SUS disponibiliza fórmula láctea para o bebê. A equipe orientará como proceder e apoiará você.</li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section id="htlv">
+ <div class="wrap split">
+  <div><span class="tag">03 • HTLV</span><h2>HTLV: uma infecção que também precisa ser conhecida</h2>
+   <p>HTLV significa vírus linfotrópico de células T humanas. Os tipos 1 e 2 podem ser transmitidos da mãe para o bebê durante a gestação, o parto e principalmente pela amamentação.</p>
+   <p>A triagem para HTLV 1 e 2 passou a integrar o pré-natal no Brasil a partir de 2024. Se houver resultado reagente, são necessários exames confirmatórios e orientação profissional.</p>
+  </div>
+  <div class="info">
+   <h3>Se houver confirmação de HTLV</h3>
+   <ul>
+    <li>A equipe explicará o resultado e organizará o acompanhamento.</li>
+    <li>O Guia de Vigilância do HTLV da Secretaria de Estado de Saúde do Rio de Janeiro indica a cesariana como via de parto preferencial para gestantes com diagnóstico confirmado.</li>
+    <li>A amamentação é contraindicada quando a infecção está confirmada, devido ao risco de transmissão pelo leite. A equipe orientará a inibição da lactação e a alimentação do bebê com fórmula infantil.</li>
+    <li>O bebê deverá ser acompanhado na atenção primária e no serviço especializado. A sorologia é realizada a partir dos 18 meses, conforme orientação.</li>
+   </ul>
+   <div class="callout"><strong>Atenção:</strong> não suspenda a amamentação nem inicie medicamentos por conta própria após um exame de triagem. Aguarde a avaliação e a confirmação diagnóstica, com orientação da equipe.</div>
+  </div>
+ </div>
+</section>
+
+<section class="soft" id="apoio">
+ <div class="wrap">
+  <div class="intro"><div class="eyebrow">Você tem direitos</div><h2>Seu diagnóstico não é motivo para discriminação</h2>
+   <p>Você tem direito a atendimento pelo SUS, informação clara, tratamento indicado, acompanhamento e privacidade. A Lei nº 12.984/2014 criminaliza determinadas condutas discriminatórias contra pessoas vivendo com HIV.</p>
+  </div>
+  <div class="cards">
+   <article class="card"><div class="emoji">🔒</div><h3>Sigilo</h3><p>Suas informações de saúde devem ser protegidas. Você pode conversar reservadamente com a equipe.</p></article>
+   <article class="card"><div class="emoji">💗</div><h3>Acolhimento</h3><p>Você merece ser ouvida sem julgamentos. Medo, tristeza ou dúvidas podem ser compartilhados com os profissionais que acompanham você.</p></article>
+   <article class="card"><div class="emoji">🏥</div><h3>Acesso ao cuidado</h3><p>Procure a unidade de saúde onde realiza o pré-natal para receber orientação, encaminhamento e continuidade do acompanhamento.</p></article>
+  </div>
+ </div>
+</section>
+
+<section id="duvidas">
+ <div class="wrap">
+  <div class="intro"><div class="eyebrow">Perguntas frequentes</div><h2>Talvez você esteja se perguntando…</h2></div>
+  <details><summary>Se eu não tenho sintomas, preciso fazer os exames?</summary><p>Sim. Algumas infecções podem não apresentar sintomas. A testagem recomendada no pré-natal é importante mesmo quando você se sente bem.</p></details>
+  <details><summary>Se meu exame der positivo, meu bebê necessariamente terá a infecção?</summary><p>Não necessariamente. O risco e os cuidados dependem da infecção, do momento do diagnóstico e das medidas adotadas. Procure a equipe para avaliação e acompanhamento individualizados.</p></details>
+  <details><summary>Tenho vergonha de contar ao meu parceiro ou à equipe. O que faço?</summary><p>Você pode pedir uma conversa reservada com o profissional de saúde e explicar que está com medo ou vergonha. A equipe deve acolher você e orientar os próximos passos com respeito.</p></details>
+  <details><summary>Posso parar o tratamento quando me sentir melhor?</summary><p>Não interrompa nem altere medicamentos por conta própria. Converse com a equipe antes de qualquer mudança, mesmo que esteja se sentindo bem.</p></details>
+  <details><summary>Onde devo procurar ajuda?</summary><p>Procure a unidade de saúde onde realiza o pré-natal. Se não conseguir atendimento ou tiver uma situação urgente, procure um serviço de saúde presencial para orientação.</p></details>
+ </div>
+</section>
+
+<div class="quote"><div class="eyebrow" style="color:#c9ded6">Uma mensagem para você</div><h2>Você não é o seu diagnóstico.</h2><p>“Pedir ajuda é um gesto de coragem. Você merece cuidado, respeito e apoio em cada etapa da gestação.”</p></div>
+</main>
+
+<footer>
+ <div class="wrap">
+  <h3 style="color:white">Gestar com Cuidado</h3>
+  <p>Material educativo para orientação de gestantes sobre prevenção da transmissão vertical.</p>
+  <p class="disclaimer" style="color:#d0ded9">Este conteúdo não substitui consulta, diagnóstico ou orientação individual de profissionais de saúde. As condutas devem ser definidas pela equipe responsável, de acordo com os protocolos vigentes e a situação de cada gestante.</p>
+  <div class="sources"><strong>Fontes para consulta:</strong><br>
+   • Trabalho acadêmico: <em>Transmissão vertical de HIV e sífilis em gestantes: panorama de Teresópolis frente ao cenário do Estado do Rio de Janeiro</em> (2026).<br>
+   • Ministério da Saúde — <a href="https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/aids-hiv/prevencao-a-transmissao-vertical" target="_blank" rel="noopener">Prevenção à transmissão vertical</a>.<br>
+   • Ministério da Saúde — <a href="https://www.gov.br/saude/pt-br/assuntos/pcdt/p/prevencao-da-transmissao-vertical-do-hiv-sifilis-e-hepatites-virais/view" target="_blank" rel="noopener">PCDT para prevenção da transmissão vertical</a>.<br>
+   • Secretaria de Estado de Saúde do Rio de Janeiro — Guia de Vigilância do HTLV para Coordenações Municipais de IST/AIDS (2026).
+  </div>
+  <p style="margin-top:22px;color:#b9cbc4">Projeto educativo • Enfermagem • UNIFESO</p>
+ </div>
+</footer>
+</body>
+</html>
